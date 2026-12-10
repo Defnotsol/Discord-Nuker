@@ -1,4 +1,4 @@
-# 💀 Bad Discord Nuker 💀
+ Bad Discord Nuker 
 
 
 <p align="center">
