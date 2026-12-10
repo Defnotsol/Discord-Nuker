@@ -11,7 +11,6 @@
 [<a href="https://github.com/Bad-Discord/Discord-Nuker/#installation"> How to install</a> ] - 
 [<a href="https://github.com/Bad-Discord/Discord-Nuker/#Screenshots"> Screenshots</a> ]
 
-</p>(https://github.com/Bad-Discord/Discord-Nuker/tree/main/persian_docs/)
 
 ### *Features :*
 > - [x] *Spam in all channels*
